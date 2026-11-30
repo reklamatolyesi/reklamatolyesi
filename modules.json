@@ -6,11 +6,11 @@
       "path": "menu-2",
       "local": "header",
       "desing": {
-        "bgcolor": "#1e3046",
+        "bgcolor": "#101B2B",
         "color": "#ffffff",
         "activebgcolor": "#ffffff",
         "activecolor": "#000000",
-        "height": "100px",
+        "height": "84px",
         "ariaToggle": {
           "tr": "Menüyü aç/kapat",
           "en": "Toggle menu",
@@ -21,16 +21,16 @@
           "en": "Close menu",
           "ar": "إغلاق القائمة"
         },
-        "logobg": "transparent",
+        "logobg": "#ffffff",
         "logoborder": "none",
-        "logoradius": "0",
-        "logopad": "0",
+        "logoradius": "6px",
+        "logopad": "4px",
         "logopadmobil": "0",
-        "logomaxh": "100px",
+        "logomaxh": "72px",
         "logoimg": "",
-        "langcolor": "#1e3046",
+        "langcolor": "#ffffff",
         "langbg": "transparent",
-        "tekSatir": "",
+        "tekSatir": "1",
         "logoDark": "",
         "duzen": "",
         "ctaText": "",
@@ -45,25 +45,68 @@
     },
     {
       "index": 1,
-      "name": "Footer 2",
-      "path": "footer-1",
+      "name": "Alt Tabela — zincirle asılı sallanan dükkân tabelası + vitrin camları",
+      "path": "alt-tabela",
       "local": "footer",
       "desing": {
-        "bgcolor": "#183656",
-        "color": "#f3f6f7",
-        "img": "",
-        "imgwidth": "250px",
-        "stil": "ortali-sade",
-        "showlang": true,
-        "showsocial": true,
-        "social": [],
-        "langcolor": ""
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "adres": "Mücahitler, 52076. Sk. No:5F., 27090 Şehitkamil/Gaziantep",
+        "baslik": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "bosluk": "clamp(48px, 6vw, 80px)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "cta_ad": {
+          "ar": "واتساب",
+          "en": "WhatsApp",
+          "tr": "WhatsApp"
+        },
+        "cta_url": "https://wa.me/905316791014",
+        "eposta": "info@reklamatolyesi.org",
+        "hakkinda": {
+          "ar": "ورشة لافتات وطباعة وتغليف مركبات وتصميم في غازي عنتاب.",
+          "en": "Signage, print, vehicle wrapping and design workshop in Gaziantep.",
+          "tr": "Gaziantep’te tabela, baskı, araç kaplama ve tasarım atölyesi."
+        },
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "logoH": "48px",
+        "max": "1200px",
+        "metin": "",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "rightsText": "",
+        "tel": "+905316791014",
+        "text": "var(--mx-site-text, #111318)",
+        "ust": "",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "yuvarlak": "18px"
       },
       "id": "ap733e",
       "category": "footer",
       "data": [],
       "version": "1.0.0",
-      "icon": "web_asset"
+      "icon": "storefront",
+      "description": "Kalın çubuğa iki zincirle asılı, hafifçe sallanan dükkân tabelası (logo, tanıtım, düğme); altında kalın kayıt çerçeveli vitrin: sayfalar, bağlantılar, iletişim ve saatler cam bölmelerde; vitrinin dibinde çizgili kaldırım şeridi, en altta sosyal, telif, yasal, dil, başa dön. Mahalle dükkânı dili: marka asılı bir tabela (zincir + sallanma, hover'da durur), bilgi bir vitrinin camlarında — bölme sayısı tekse son cam tam genişliğe yayılır, boş cam kalmaz; lokanta, kebapçı, çay bahçesi gibi sokak işletmeleri için. Sayfalar site sayfalarından, iletişim desing → site ayarı, sosyal wmSocialBar, dil seçici {{langbar}}. Metinler dil sözlüğü / lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "hakkinda": "kısa tanıtım (dil sözlüğü; yoksa setting.description)",
+          "tel": "telefon (yoksa setting.phone)",
+          "eposta": "e-posta (yoksa setting.email)",
+          "adres": "adres (dil sözlüğü; yoksa setting.address)",
+          "services": "bağlantı listesi [{ name, href }] (footer-10)",
+          "hours": "çalışma saatleri [{ days, time }]",
+          "legal": "yasal bağlantılar [{ text, href }]",
+          "social": "sosyal hesaplar [{ ad, url }] (yoksa site ayarı)",
+          "rightsText": "telif satırı (yoksa @all-rights@)",
+          "nlTitle": "bülten başlığı (bülten formu yalnız başlık/metin + alıcı e-posta varken)"
+        }
+      }
     },
     {
       "index": 2,
@@ -284,14 +327,66 @@
       }
     },
     {
-      "name": "Hero 2 (Ortalanmış)",
+      "name": "Açılış Bölünmüş — metin + dikey görsel, rozet kartı",
       "desing": {
         "max": "1200px",
-        "gradient": "linear-gradient(150deg, #183656 0%, #1e3046 55%, #0f2740 100%)",
-        "glow1": "rgba(244, 123, 32, 0.45)",
-        "glow2": "rgba(253, 193, 6, 0.30)",
-        "btnbg": "#25D366",
-        "btncolor": "#0B1120",
+        "accent": "#FF8A1F",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "#101B2B",
+        "alt": {
+          "ar": "آلة طباعة رقمية",
+          "en": "Digital printing machine",
+          "tr": "Dijital baskı makinesi"
+        },
+        "baslik": {
+          "ar": "خدمات اللافتات والإعلان في غازي عنتاب",
+          "en": "Signage and Advertising Services in Gaziantep",
+          "tr": "Gaziantep Tabela ve Reklam Hizmetleri"
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "color": "var(--mx-site-text, #111318)",
+        "cta2_ad": {
+          "ar": "90 531 679 10 14+",
+          "en": "+90 531 679 10 14",
+          "tr": "0531 679 10 14"
+        },
+        "cta2_url": "tel:+905316791014",
+        "cta_ad": {
+          "ar": "اطلب عرض سعر عبر واتساب",
+          "en": "Get a quote on WhatsApp",
+          "tr": "WhatsApp ile teklif al"
+        },
+        "cta_url": {
+          "ar": "https://wa.me/905316791014?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1",
+          "en": "https://wa.me/905316791014?text=Hello%2C%20I%20would%20like%20a%20quote.",
+          "tr": "https://wa.me/905316791014?text=Merhaba%2C%20Reklam%20At%C3%B6lyesi%27nden%20teklif%20almak%20istiyorum."
+        },
+        "img": "/page/sss0kjs1ka/y1xbq.webp",
+        "img2": "",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "metin": {
+          "ar": "راسلنا لأعمال اللافتات والحروف البارزة وتغليف المركبات والطباعة الرقمية والتصميم والمنتجات الترويجية وأجنحة المعارض.",
+          "en": "Write to us for signage, channel letters, vehicle wrapping, digital printing, graphic design, promotional products and exhibition stands.",
+          "tr": "Tabela, kutu harf, araç kaplama, dijital baskı, grafik tasarım, promosyon ürünleri ve fuar standı işleriniz için bize yazın."
+        },
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "poster": "",
+        "rozet_deger": "",
+        "rozet_ikon": "",
+        "rozet_metin": "",
+        "text": "var(--mx-site-text, #111318)",
+        "ust": {
+          "ar": "غازي عنتاب · ورشة شهيت كامل",
+          "en": "Gaziantep · Şehitkamil workshop",
+          "tr": "Gaziantep · Şehitkamil atölyesi"
+        },
+        "video": "",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "yuvarlak": "6px",
         "badge": {
           "tr": "Reklam Atölyesi",
           "en": "Reklam Atölyesi",
@@ -321,20 +416,26 @@
           "tr": "Hizmetlerimiz",
           "en": "Our Services",
           "ar": "خدماتنا"
-        },
-        "btn2Url": "hizmetlerimiz"
+        }
       },
       "category": "hero",
-      "description": "Ortalanmış hero varyantı (hero-1'in split düzenine alternatif). Blur glow arka plan animasyonları, rozet, büyük başlık ve iki CTA butonu; tamamen desing token'larıyla renklendirilir.",
+      "description": "Solda üst etiket, h1, metin, iki düğme ve çizgiyle ayrılmış sayı satırı; sağda 4:5 dikey görsel, köşesinde yüzen rozet kartı (rozet_* alanı). hero-1 görsel üstü gradyan örtüdür; bu modül metni ve görseli ayrı sütunlara böler, görsel örtüsüz ve tam renklidir. Başlık h1, ilk görsel eager. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "hero",
+      "icon": "vertical_split",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing/data",
+        "alanlar": {
+          "ikon": "madde ikonu (Material Symbols)",
+          "deger": "sayı/değer (ör. 1.200+, dil sözlüğü olabilir)",
+          "metin": "madde metni (dil sözlüğü)",
+          "img": "madde görseli (mozaik yerleşimlerde)",
+          "url": "madde bağlantısı"
+        }
       },
       "id": "zx6vn4",
-      "path": "hero-2",
+      "path": "acilis-bolunmus",
       "local": "body",
       "data": [],
       "index": 8
@@ -344,9 +445,9 @@
       "desing": {
         "stil": "",
         "max": "1200px",
-        "gradient": "linear-gradient(135deg, #183656 0%, #1e3046 100%)",
-        "btnbg": "#25D366",
-        "btncolor": "#0B1120",
+        "gradient": "linear-gradient(135deg,#101B2B 0%,#183656 100%)",
+        "btnbg": "#FF8A1F",
+        "btncolor": "#101B2B",
         "title": {
           "tr": "Projeniz için teklif alın",
           "en": "Get a quote for your project",
@@ -390,10 +491,10 @@
       "index": 9
     },
     {
-      "name": "Çağrı Sade Bağlantı — çizgi ve altı çizili eylemler",
-      "description": "Üstte ince çizgi, bir yanda küçük etiket + başlık, öbür yanda düğme yerine ok işaretli altı çizili bağlantılar. Gürültüsüz. Hiç dolgu/kutu yok; lüks/minimal markalarda bağırmayan çağrı. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık da düğme de yoksa blok basılmaz.",
+      "name": "Çağrı Adımlar — numaralı yol, sonda eylem",
+      "description": "Başlığın altında maddeler (data) çizgiyle bağlı numaralı adımlardır; çizginin sonunda birincil düğme. Madde yoksa yalnız düğmeler. Eylemi sürecin son adımı olarak gösterir («3 adımda başlayın»). Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık da düğme de yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "horizontal_rule",
+      "icon": "conversion_path",
       "category": "cta",
       "subCategory": "minimal-links",
       "tags": [
@@ -406,8 +507,8 @@
       ],
       "desing": {
         "max": "1200px",
-        "bosluk": "clamp(40px, 6vw, 72px)",
-        "yuvarlak": "18px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "6px",
         "ust": {
           "tr": "Üretim ve keşif",
           "en": "Production & site visit",
@@ -459,7 +560,48 @@
         "bgcolor": "var(--mx-site-bg, #ffffff)",
         "color": "var(--mx-site-text, #111318)"
       },
-      "data": [],
+      "data": [
+        {
+          "baslik": {
+            "ar": "المعاينة والقياس",
+            "en": "Survey & measurement",
+            "tr": "Keşif ve ölçüm"
+          },
+          "ikon": "straighten"
+        },
+        {
+          "baslik": {
+            "ar": "التصميم",
+            "en": "Design",
+            "tr": "Tasarım"
+          },
+          "ikon": "draw"
+        },
+        {
+          "baslik": {
+            "ar": "الإنتاج",
+            "en": "Production",
+            "tr": "Üretim"
+          },
+          "ikon": "precision_manufacturing"
+        },
+        {
+          "baslik": {
+            "ar": "التركيب",
+            "en": "Installation",
+            "tr": "Montaj"
+          },
+          "ikon": "construction"
+        },
+        {
+          "baslik": {
+            "ar": "خدمة ما بعد البيع",
+            "en": "After-sales",
+            "tr": "Satış sonrası"
+          },
+          "ikon": "support_agent"
+        }
+      ],
       "veri": {
         "statik": true,
         "dinamik": false,
@@ -471,7 +613,7 @@
         }
       },
       "id": "vekume",
-      "path": "cagri-sade-bag",
+      "path": "cagri-adimlar",
       "local": "body",
       "index": 10
     },
@@ -1018,6 +1160,641 @@
       "path": "sss-bolunmus",
       "local": "body",
       "index": 13
+    },
+    {
+      "name": "Açılış Bölünmüş — metin + dikey görsel, rozet kartı",
+      "description": "Solda üst etiket, h1, metin, iki düğme ve çizgiyle ayrılmış sayı satırı; sağda 4:5 dikey görsel, köşesinde yüzen rozet kartı (rozet_* alanı). hero-1 görsel üstü gradyan örtüdür; bu modül metni ve görseli ayrı sütunlara böler, görsel örtüsüz ve tam renklidir. Başlık h1, ilk görsel eager. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "vertical_split",
+      "category": "hero",
+      "subCategory": "split",
+      "tags": [
+        "hero",
+        "split",
+        "image",
+        "badge",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "6px",
+        "ust": {
+          "ar": "غازي عنتاب · ورشة شهيت كامل",
+          "en": "Gaziantep · Şehitkamil workshop",
+          "tr": "Gaziantep · Şehitkamil atölyesi"
+        },
+        "baslik": {
+          "ar": "خدمات اللافتات والإعلان في غازي عنتاب",
+          "en": "Signage and Advertising Services in Gaziantep",
+          "tr": "Gaziantep Tabela ve Reklam Hizmetleri"
+        },
+        "metin": {
+          "ar": "راسلنا لأعمال اللافتات والحروف البارزة وتغليف المركبات والطباعة الرقمية والتصميم والمنتجات الترويجية وأجنحة المعارض.",
+          "en": "Write to us for signage, channel letters, vehicle wrapping, digital printing, graphic design, promotional products and exhibition stands.",
+          "tr": "Tabela, kutu harf, araç kaplama, dijital baskı, grafik tasarım, promosyon ürünleri ve fuar standı işleriniz için bize yazın."
+        },
+        "img": "/page/sup8pnlhw2/d6n7c.webp",
+        "img2": "",
+        "video": "",
+        "poster": "",
+        "alt": {
+          "ar": "تركيب لوحة توتيم",
+          "en": "Pylon sign installation",
+          "tr": "Totem tabela montajı"
+        },
+        "cta_ad": {
+          "ar": "اطلب عرض سعر عبر واتساب",
+          "en": "Get a quote on WhatsApp",
+          "tr": "WhatsApp ile teklif al"
+        },
+        "cta_url": {
+          "ar": "https://wa.me/905316791014?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1",
+          "en": "https://wa.me/905316791014?text=Hello%2C%20I%20would%20like%20a%20quote.",
+          "tr": "https://wa.me/905316791014?text=Merhaba%2C%20Reklam%20At%C3%B6lyesi%27nden%20teklif%20almak%20istiyorum."
+        },
+        "cta2_ad": {
+          "ar": "90 531 679 10 14+",
+          "en": "+90 531 679 10 14",
+          "tr": "0531 679 10 14"
+        },
+        "cta2_url": "tel:+905316791014",
+        "rozet_ikon": "",
+        "rozet_deger": "",
+        "rozet_metin": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "#FF8A1F",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "#101B2B",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data",
+        "alanlar": {
+          "ikon": "madde ikonu (Material Symbols)",
+          "deger": "sayı/değer (ör. 1.200+, dil sözlüğü olabilir)",
+          "metin": "madde metni (dil sözlüğü)",
+          "img": "madde görseli (mozaik yerleşimlerde)",
+          "url": "madde bağlantısı"
+        }
+      },
+      "id": "cxmfa2",
+      "path": "acilis-bolunmus",
+      "local": "body",
+      "index": 14
+    },
+    {
+      "name": "Hizmet Bento — öne çıkan büyük hücreli hizmet mozaiği",
+      "description": "Hizmetler farklı boyutlu hücrelerden oluşan bir mozaikte: ilk hizmet görselli büyük hücre, diğerleri ikonlu küçük hücreler; maddeler ve bağlantı her hücrede. Hizmetler eşit kartlar değil, önem sırasına göre boyutlanan bento ızgara; amiral hizmet görselle öne çıkar. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "dashboard",
+      "category": "hizmet",
+      "subCategory": "bento",
+      "tags": [
+        "hizmet",
+        "bento",
+        "mosaic",
+        "featured",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "6px",
+        "ust": {
+          "ar": "الخدمات",
+          "en": "Services",
+          "tr": "Hizmetler"
+        },
+        "baslik": {
+          "ar": "ماذا تريد أن نصنع لك؟",
+          "en": "What do you need made?",
+          "tr": "Ne yaptırmak istiyorsunuz?"
+        },
+        "metin": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "#FF8A1F",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "alt": {
+            "ar": "لوحة",
+            "en": "Sign",
+            "tr": "Tabela"
+          },
+          "baslik": {
+            "ar": "لوحة",
+            "en": "Sign",
+            "tr": "Tabela"
+          },
+          "ikon": "storefront",
+          "img": "/page/sup8pnlhw2/d6n7c.webp",
+          "linkMetin": {
+            "ar": "عرض",
+            "en": "View",
+            "tr": "İncele"
+          },
+          "metin": {
+            "ar": "تصنيع لافتات احترافية في غازي عنتاب. حروف بارزة، LED، أعمدة إعلانية، أكريليك وحلول لافتات مضيئة. تكنولوجيا حديثة ومواد عالية الجودة.",
+            "en": "Professional sign manufacturing in Gaziantep. Channel letters, LED, totems, acrylic and illuminated sign solutions. Modern technology and quality materials.",
+            "tr": "Gaziantep'te profesyonel tabela imalatı. Kutu harf, LED, totem, pleksiglas ve ışıklı tabela çözümleri. Modern teknoloji ve kaliteli malzemeler."
+          },
+          "url": "tabela-fcm"
+        },
+        {
+          "alt": {
+            "ar": "طباعة رقمية",
+            "en": "Digital Printing",
+            "tr": "Dijital Baskı"
+          },
+          "baslik": {
+            "ar": "طباعة رقمية",
+            "en": "Digital Printing",
+            "tr": "Dijital Baskı"
+          },
+          "ikon": "print",
+          "img": "/page/sss0kjs1ka/y1xbq.webp",
+          "linkMetin": {
+            "ar": "عرض",
+            "en": "View",
+            "tr": "İncele"
+          },
+          "metin": {
+            "ar": "حلول طباعة رقمية بجميع الأحجام في غازي عنتاب. خدمات طباعة الملصقات واللافتات والبانرات والشبكات بأسعار مناسبة. احصل على عرض سعر من ورشة الإعلانات.",
+            "en": "Digital printing solutions of all sizes in Gaziantep. Poster, banner, and mesh printing services at affordable prices. Get a quote from Reklam Atölyesi.",
+            "tr": "Gaziantep'te her boyutta dijital baskı çözümleri. Poster, afiş, branda ve mesh baskı hizmetleri uygun fiyatlarla. Reklam Atölyesi'nden teklif alın."
+          },
+          "url": "dijital-baski-9a6"
+        },
+        {
+          "alt": {
+            "ar": "تغليف المركبات",
+            "en": "Vehicle Wrapping",
+            "tr": "Araç Kaplama"
+          },
+          "baslik": {
+            "ar": "تغليف المركبات",
+            "en": "Vehicle Wrapping",
+            "tr": "Araç Kaplama"
+          },
+          "ikon": "local_shipping",
+          "img": "/page/arac001/juucl.webp",
+          "linkMetin": {
+            "ar": "عرض",
+            "en": "View",
+            "tr": "İncele"
+          },
+          "metin": {
+            "ar": "خدمات تغليف المركبات والإعلانات الاحترافية في غازي عنتاب. حلول أساطيل الشركات والمركبات التجارية. احصل على عرض سعر من ورشة الإعلانات.",
+            "en": "Professional vehicle wrapping and advertising services in Gaziantep. Corporate fleet and commercial vehicle solutions. Get a quote from Reklam Atölyesi.",
+            "tr": "Gaziantep'te profesyonel araç kaplama ve reklam giydirme hizmetleri. Kurumsal filo ve ticari araç çözümleri. Reklam Atölyesi'nden teklif alın."
+          },
+          "url": "arac-kaplama-pv9"
+        },
+        {
+          "alt": {
+            "ar": "تصميم جرافيكي",
+            "en": "Graphic Design",
+            "tr": "Grafik Tasarım"
+          },
+          "baslik": {
+            "ar": "تصميم جرافيكي",
+            "en": "Graphic Design",
+            "tr": "Grafik Tasarım"
+          },
+          "ikon": "brush",
+          "img": "/page/z946lwx1rs/ebgen.webp",
+          "linkMetin": {
+            "ar": "عرض",
+            "en": "View",
+            "tr": "İncele"
+          },
+          "metin": {
+            "ar": "ارفع علامتك التجارية مع خبراء التصميم الجرافيكي في غازي عنتاب! تميز بشعارات جذابة، ومنشورات مؤثرة، ومرئيات رقمية. احصل على عرض سعر من ورشة الإعلانات.",
+            "en": "Elevate your brand with Gaziantep graphic design experts! Stand out with stunning logos, impressive brochures, and impactful digital visuals.",
+            "tr": "Gaziantep grafik tasarım uzmanlarıyla markanızı yükseltin! Çarpıcı logolar, etkileyici broşürler ve dijital görsellerle fark yaratın."
+          },
+          "url": "gaziantep-grafik-tasarim"
+        },
+        {
+          "alt": {
+            "ar": "أكشاك وأنظمة المعارض",
+            "en": "Stand and Fair Systems",
+            "tr": "Stand ve Fuar Sistemleri"
+          },
+          "baslik": {
+            "ar": "أكشاك وأنظمة المعارض",
+            "en": "Stand and Fair Systems",
+            "tr": "Stand ve Fuar Sistemleri"
+          },
+          "ikon": "festival",
+          "img": "/page/stand001/d646f.webp",
+          "linkMetin": {
+            "ar": "عرض",
+            "en": "View",
+            "tr": "İncele"
+          },
+          "metin": {
+            "ar": "أجنحة معارض احترافية وأنظمة عرض في غازي عنتاب. حلول الأجنحة المعيارية، واللافتات المتدحرجة، والأجنحة المصممة خصيصًا. احصل على عرض سعر من ورشة الإعلانات.",
+            "en": "Professional trade show stands and display systems in Gaziantep. Modular stands, roll-ups, and custom design stand solutions.",
+            "tr": "Gaziantep'te profesyonel fuar standı ve sergileme sistemleri. Modüler stand, roll-up ve özel tasarım stand çözümleri. Reklam Atölyesi'nden teklif alın."
+          },
+          "url": "stand-sistemleri"
+        },
+        {
+          "alt": {
+            "ar": "منتجات ترويجية",
+            "en": "Promotional Products",
+            "tr": "Promosyon Ürünleri"
+          },
+          "baslik": {
+            "ar": "منتجات ترويجية",
+            "en": "Promotional Products",
+            "tr": "Promosyon Ürünleri"
+          },
+          "ikon": "redeem",
+          "img": "/page/promo002/yilr6.webp",
+          "linkMetin": {
+            "ar": "عرض",
+            "en": "View",
+            "tr": "İncele"
+          },
+          "metin": {
+            "ar": "منتجات ترويجية للشركات وخدمات طباعة في غازي عنتاب. أجندات، أقلام، تقاويم وحلول ترويجية بتصميم خاص. احصل على عرض سعر من ورشة الإعلانات.",
+            "en": "Corporate promotional products and printing services in Gaziantep. Agendas, pens, calendars and custom-designed promotional solutions.",
+            "tr": "Gaziantep'te kurumsal promosyon ürünleri ve baskı hizmetleri. Ajanda, kalem, takvim ve özel tasarım promosyon çözümleri."
+          },
+          "url": "promosyon-urunleri-ijc"
+        },
+        {
+          "baslik": {
+            "ar": "تصميم مواقع الويب في غازي عنتاب",
+            "en": "Gaziantep Web Design",
+            "tr": "Gaziantep Web Tasarım"
+          },
+          "ikon": "language",
+          "linkMetin": {
+            "ar": "عرض",
+            "en": "View",
+            "tr": "İncele"
+          },
+          "metin": {
+            "ar": "تصميم مواقع الويب في غازي عنتاب: مواقع شركات وكتالوجات ومتاجر إلكترونية سريعة ومتوافقة مع الجوال ومحركات البحث. اطلب عرض سعر عبر واتساب.",
+            "en": "Gaziantep web design: mobile-friendly, fast, SEO-ready corporate, catalogue and e-commerce websites. Get a quote from Reklam Atölyesi on WhatsApp.",
+            "tr": "Gaziantep web tasarım: mobil uyumlu, hızlı ve SEO uyumlu kurumsal site, katalog ve e-ticaret sitesi. Reklam Atölyesi'nden WhatsApp ile teklif alın."
+          },
+          "url": "gaziantep-web-tasarim"
+        },
+        {
+          "baslik": {
+            "ar": "تطوير تطبيقات الجوال في غازي عنتاب",
+            "en": "Gaziantep Mobile App Development",
+            "tr": "Gaziantep Mobil Uygulama"
+          },
+          "ikon": "smartphone",
+          "linkMetin": {
+            "ar": "عرض",
+            "en": "View",
+            "tr": "İncele"
+          },
+          "metin": {
+            "ar": "تطوير تطبيقات الجوال في غازي عنتاب: تطبيقات أندرويد وiOS من قاعدة شيفرة واحدة للطلبات والحجوزات والكتالوجات. اطلب عرض سعر عبر واتساب.",
+            "en": "Gaziantep mobile app development: Android and iOS apps from one codebase for orders, bookings and catalogues. Get a quote from Reklam Atölyesi on WhatsApp.",
+            "tr": "Gaziantep mobil uygulama geliştirme: Android ve iOS için tek kod tabanlı uygulama, sipariş, randevu ve katalog uygulamaları. WhatsApp ile teklif alın."
+          },
+          "url": "gaziantep-mobil-uygulama"
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "baslik": "hizmet adı — dil sözlüğü (zorunlu; eski `ad`)",
+          "metin": "kısa açıklama — dil sözlüğü (eski `ozet`)",
+          "maddeler": "kapsam maddeleri — dil sözlüğü dizisi",
+          "ikon": "Material Symbols adı",
+          "img": "görsel yolu",
+          "alt": "görsel alt metni — dil sözlüğü",
+          "fiyat": "fiyat / «…'den başlayan» — dil sözlüğü ya da düz metin",
+          "url": "detay sayfası bağlantısı",
+          "linkMetin": "bağlantı yazısı (yoksa desing `linkMetin` / eski `ctaLabel`, o da yoksa «Devamını oku»)"
+        }
+      },
+      "id": "7jji72",
+      "path": "hizmet-bento",
+      "local": "body",
+      "index": 15
+    },
+    {
+      "name": "Çağrı Adımlar — numaralı yol, sonda eylem",
+      "description": "Başlığın altında maddeler (data) çizgiyle bağlı numaralı adımlardır; çizginin sonunda birincil düğme. Madde yoksa yalnız düğmeler. Eylemi sürecin son adımı olarak gösterir («3 adımda başlayın»). Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık da düğme de yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "conversion_path",
+      "category": "cta",
+      "subCategory": "steps-to-action",
+      "tags": [
+        "cta",
+        "steps",
+        "process",
+        "path",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "6px",
+        "ust": {
+          "ar": "كيف نعمل",
+          "en": "How we work",
+          "tr": "Nasıl ilerliyoruz"
+        },
+        "baslik": {
+          "ar": "من المعاينة إلى التركيب",
+          "en": "From survey to installation",
+          "tr": "Keşiften montaja"
+        },
+        "metin": "",
+        "btn1Text": {
+          "ar": "عملية الإنتاج",
+          "en": "Production process",
+          "tr": "Üretim süreci"
+        },
+        "btn1Url": "uretim-sureci",
+        "btn2Text": {
+          "ar": "المعاينة وعرض السعر",
+          "en": "Sign survey & quote",
+          "tr": "Tabela keşfi ve teklif"
+        },
+        "btn2Url": "tabela-kesif",
+        "img": "",
+        "alt": "",
+        "ikon": "",
+        "not": "",
+        "number": "",
+        "numberText": "",
+        "waLabel": "",
+        "waTitle": "",
+        "waMessage": "",
+        "hours": "",
+        "hoursLabel": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "yaziRenk": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "baslik": {
+            "ar": "المعاينة والقياس",
+            "en": "Survey & measurement",
+            "tr": "Keşif ve ölçüm"
+          },
+          "ikon": "straighten"
+        },
+        {
+          "baslik": {
+            "ar": "التصميم",
+            "en": "Design",
+            "tr": "Tasarım"
+          },
+          "ikon": "draw"
+        },
+        {
+          "baslik": {
+            "ar": "الإنتاج",
+            "en": "Production",
+            "tr": "Üretim"
+          },
+          "ikon": "precision_manufacturing"
+        },
+        {
+          "baslik": {
+            "ar": "التركيب",
+            "en": "Installation",
+            "tr": "Montaj"
+          },
+          "ikon": "construction"
+        },
+        {
+          "baslik": {
+            "ar": "خدمة ما بعد البيع",
+            "en": "After-sales",
+            "tr": "Satış sonrası"
+          },
+          "ikon": "support_agent"
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (madde)",
+          "baslik": "dil sözlüğü (madde yazısı, zorunlu)",
+          "aciklama": "dil sözlüğü (madde alt yazısı)"
+        }
+      },
+      "id": "ld11d4",
+      "path": "cagri-adimlar",
+      "local": "body",
+      "index": 16
+    },
+    {
+      "name": "Çağrı WhatsApp — sohbet penceresi kartı",
+      "description": "Solda başlık + düğmeler; sağda sohbet penceresi görünümlü kart: üst çubukta WhatsApp başlığı, balonda çalışma saati, altta «yaz» düğmesi. Numara yoksa yalnız sol taraf ortalanır. cta-3'ün düz WhatsApp kartı yerine gerçek mesajlaşma arayüzü taklidi (balon + gönder çubuğu); anlık iletişime çağırır. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık da düğme de yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "chat",
+      "category": "cta",
+      "subCategory": "whatsapp-chat",
+      "tags": [
+        "cta",
+        "whatsapp",
+        "chat",
+        "contact",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "6px",
+        "ust": {
+          "ar": "عرض السعر",
+          "en": "Quote",
+          "tr": "Teklif"
+        },
+        "baslik": {
+          "ar": "أرسل القياس وصورة",
+          "en": "Send us the size and a photo",
+          "tr": "Ölçüyü ve fotoğrafı gönderin"
+        },
+        "metin": {
+          "ar": "أرسل صورة المكان والقياس التقريبي ونوع العمل عبر واتساب.",
+          "en": "Send a photo of the spot, rough size and the kind of work on WhatsApp.",
+          "tr": "Alan fotoğrafı, yaklaşık ölçü ve istediğiniz iş türünü WhatsApp’tan yazın."
+        },
+        "btn1Text": {
+          "ar": "راسلنا على واتساب",
+          "en": "Message on WhatsApp",
+          "tr": "WhatsApp’tan yaz"
+        },
+        "btn1Url": {
+          "ar": "https://wa.me/905316791014?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1",
+          "en": "https://wa.me/905316791014?text=Hello%2C%20I%20would%20like%20a%20quote.",
+          "tr": "https://wa.me/905316791014?text=Merhaba%2C%20Reklam%20At%C3%B6lyesi%27nden%20teklif%20almak%20istiyorum."
+        },
+        "btn2Text": {
+          "ar": "اتصل بنا",
+          "en": "Contact",
+          "tr": "İletişim"
+        },
+        "btn2Url": "iletisim",
+        "img": "",
+        "alt": "",
+        "ikon": "",
+        "not": "",
+        "number": "905316791014",
+        "numberText": "",
+        "waLabel": "",
+        "waTitle": "",
+        "waMessage": "",
+        "hours": "",
+        "hoursLabel": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "yaziRenk": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (madde)",
+          "baslik": "dil sözlüğü (madde yazısı, zorunlu)",
+          "aciklama": "dil sözlüğü (madde alt yazısı)"
+        }
+      },
+      "id": "cvd9yj",
+      "path": "cagri-whatsapp",
+      "local": "body",
+      "index": 17
+    },
+    {
+      "name": "Alt Tabela — zincirle asılı sallanan dükkân tabelası + vitrin camları",
+      "description": "Kalın çubuğa iki zincirle asılı, hafifçe sallanan dükkân tabelası (logo, tanıtım, düğme); altında kalın kayıt çerçeveli vitrin: sayfalar, bağlantılar, iletişim ve saatler cam bölmelerde; vitrinin dibinde çizgili kaldırım şeridi, en altta sosyal, telif, yasal, dil, başa dön. Mahalle dükkânı dili: marka asılı bir tabela (zincir + sallanma, hover'da durur), bilgi bir vitrinin camlarında — bölme sayısı tekse son cam tam genişliğe yayılır, boş cam kalmaz; lokanta, kebapçı, çay bahçesi gibi sokak işletmeleri için. Sayfalar site sayfalarından, iletişim desing → site ayarı, sosyal wmSocialBar, dil seçici {{langbar}}. Metinler dil sözlüğü / lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "storefront",
+      "category": "footer",
+      "subCategory": "hanging-sign",
+      "tags": [
+        "footer",
+        "sign",
+        "storefront",
+        "street",
+        "swing",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(48px, 6vw, 80px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "hakkinda": {
+          "ar": "ورشة لافتات وطباعة وتغليف مركبات وتصميم في غازي عنتاب.",
+          "en": "Signage, print, vehicle wrapping and design workshop in Gaziantep.",
+          "tr": "Gaziantep’te tabela, baskı, araç kaplama ve tasarım atölyesi."
+        },
+        "tel": "+905316791014",
+        "eposta": "info@reklamatolyesi.org",
+        "adres": "Mücahitler, 52076. Sk. No:5F., 27090 Şehitkamil/Gaziantep",
+        "cta_ad": {
+          "ar": "واتساب",
+          "en": "WhatsApp",
+          "tr": "WhatsApp"
+        },
+        "cta_url": "https://wa.me/905316791014",
+        "rightsText": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoH": "48px",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "hakkinda": "kısa tanıtım (dil sözlüğü; yoksa setting.description)",
+          "tel": "telefon (yoksa setting.phone)",
+          "eposta": "e-posta (yoksa setting.email)",
+          "adres": "adres (dil sözlüğü; yoksa setting.address)",
+          "services": "bağlantı listesi [{ name, href }] (footer-10)",
+          "hours": "çalışma saatleri [{ days, time }]",
+          "legal": "yasal bağlantılar [{ text, href }]",
+          "social": "sosyal hesaplar [{ ad, url }] (yoksa site ayarı)",
+          "rightsText": "telif satırı (yoksa @all-rights@)",
+          "nlTitle": "bülten başlığı (bülten formu yalnız başlık/metin + alıcı e-posta varken)"
+        }
+      },
+      "id": "d9gthe",
+      "path": "alt-tabela",
+      "local": "footer",
+      "index": 18
     }
   ]
 }
