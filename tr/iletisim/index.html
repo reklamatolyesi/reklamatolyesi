@@ -133,7 +133,7 @@
         "@type": "ImageObject",
         "url": "https://reklamatolyesi.org/img/logo.png"
       },
-      "dateModified": "2026-11-24T21:49:07.502Z",
+      "dateModified": "2026-11-30T10:01:18.347Z",
       "breadcrumb": {
         "@id": "https://reklamatolyesi.org/tr/iletisim/#breadcrumb"
       }
@@ -215,7 +215,7 @@
 </script>
   
   <meta name="mx-cerez-simge" content="gizle" />
-<link rel="stylesheet" href="style.css?v=36b6f653">
+<link rel="stylesheet" href="style.css?v=7ee3c80f">
 </head>
 
 <body>
@@ -451,180 +451,26 @@
   }
 </script>
 </div>
-  <div id="content"><div class="b0000-title f36" data-stil="">
-  <h1>İletişim</h1>
-</div>
-<div class="b0000" data-stil="">
-  <button
-    type="button"
-    class="b0000-menu-btn"
-    aria-expanded="false"
-    aria-controls="b0000-menu"
-  >
-    <span class="b0000-menu-btn-label">Menü</span>
-    <span class="material-symbols-outlined b0000-icon" aria-hidden="true">menu</span>
-  </button>
-  <div class="b0000-menu-overlay" id="b0000-menu-overlay" aria-hidden="true"></div>
-  <nav class="b0000-menu" id="b0000-menu" aria-label="Menü">
-    <button class="b0000-menu-close" type="button" aria-label="Menüyü Kapat" aria-controls="b0000-menu">
-      <span class="material-symbols-outlined" aria-hidden="true">close</span>
-    </button>
-    <a class="b0000-menu-link" href="/tr/gercek-uretimler/">Atölyemizden Çıkan Gerçek Üretimler</a><a class="b0000-menu-link" href="/tr/hakkimizda/">Kurumsal</a><a class="b0000-menu-link" href="/tr/hizmetlerimiz/">Hizmetlerimiz</a><a class="b0000-menu-link" href="/tr/bilgilendirme/">Bilgilendirme</a><a class="b0000-menu-link active" href="/tr/iletisim/">İletişim</a>
-  </nav>
-  <div class="b0000-main">
-    
-    
-    <div class="b0000-body"></div>
-    
-  </div>
-</div>
-
-<script>
-  setTimeout(function() {
-    var menuToggleBtn = document.querySelector(".b0000-menu-btn");
-    var menu = document.querySelector(".b0000-menu");
-    var overlay = document.querySelector(".b0000-menu-overlay");
-    var closeButton = document.querySelector(".b0000-menu-close");
-
-    if (!menuToggleBtn || !menu) {
-      return;
-    }
-
-    var mql = window.matchMedia("(max-width: 1024px)");
-
-    function openMenu() {
-      menu.classList.add("active");
-      if (overlay) {
-        overlay.classList.add("active");
-        overlay.setAttribute("aria-hidden", "false");
-      }
-      document.body.style.overflow = "hidden";
-    }
-
-    function closeMenu() {
-      menu.classList.remove("active");
-      if (overlay) {
-        overlay.classList.remove("active");
-        overlay.setAttribute("aria-hidden", "true");
-      }
-      document.body.style.overflow = "";
-      if (menuToggleBtn) {
-        menuToggleBtn.focus();
-      }
-    }
-
-    menuToggleBtn.addEventListener("click", function(e) {
-      e.preventDefault();
-      e.stopPropagation();
-      if (menu.classList.contains("active")) {
-        closeMenu();
-      } else {
-        openMenu();
-      }
-    });
-
-    if (closeButton) {
-      closeButton.addEventListener("click", function(e) {
-        e.preventDefault();
-        e.stopPropagation();
-        closeMenu();
-      });
-    }
-
-    if (overlay) {
-      overlay.addEventListener("click", function(e) {
-        e.preventDefault();
-        e.stopPropagation();
-        closeMenu();
-      });
-    }
-
-    menu.addEventListener("click", function(event) {
-      var link = event.target.closest("a");
-      var closeBtn = event.target.closest(".b0000-menu-close");
-      if (link && !closeBtn) {
-        closeMenu();
-      }
-    });
-
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && menu.classList.contains("active")) {
-        closeMenu();
-      }
-    });
-
-    menuToggleBtn.addEventListener("keydown", function(e) {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        if (menu.classList.contains("active")) {
-          closeMenu();
-        } else {
-          openMenu();
-        }
-      }
-    });
-
-    function handleBreakpoint() {
-      if (!mql.matches) {
-        menu.classList.remove("active");
-        if (overlay) {
-          overlay.classList.remove("active");
-          overlay.setAttribute("aria-hidden", "true");
-        }
-        document.body.style.overflow = "";
-      }
-    }
-
-    if (typeof mql.addEventListener === "function") {
-      mql.addEventListener("change", handleBreakpoint);
-    } else if (typeof mql.addListener === "function") {
-      mql.addListener(handleBreakpoint);
-    }
-    handleBreakpoint();
-
-    var topButtons = document.querySelectorAll(".b0000-top");
-    var bi;
-    for (bi = 0; bi < topButtons.length; bi++) {
-      topButtons[bi].addEventListener("click", function(e) {
-        e.stopPropagation();
-        var group = this.closest(".b0000-menu-group");
-        if (!group) {
-          return;
-        }
-        var sub = group.querySelector(".b0000-sub");
-        var isOpen = group.classList.toggle("open");
-        this.classList.toggle("active", isOpen);
-        var icon = this.querySelector(".b0000-icon");
-        if (icon) {
-          icon.textContent = isOpen ? "expand_less" : "expand_more";
-        }
-        if (sub) {
-          sub.classList.toggle("show", isOpen);
-        }
-      });
-    }
-  }, 100);
-</script>
-<section class="b0001-iletisim-harita-yan" aria-labelledby="b0001-iletisim-harita-yan-e2y8bl-b">
-  <div class="b0001-iletisim-harita-yan-ic">
-    <header class="b0001-iletisim-harita-yan-bas"><p class="b0001-iletisim-harita-yan-ust">Konum ve Ulaşım</p><h2 class="b0001-iletisim-harita-yan-baslik" id="b0001-iletisim-harita-yan-e2y8bl-b">Atölyemize Nasıl Gelinir?</h2><p class="b0001-iletisim-harita-yan-metin">Reklam Atölyesi, Gaziantep Şehitkamil ilçesinde Mücahitler Mahallesi 52076. Sokak No:5F adresinde hizmet veriyor. Yol tarifi için haritadaki konumu kullanabilir ya da «Yol tarifi al» bağlantısıyla Google Haritalar'da rotanızı oluşturabilirsiniz. Ziyaretinizden önce telefonla ya da WhatsApp'tan haber verirseniz sizi atölyede karşılar, tabela, kutu harf, baskı ve kaplama örneklerini birlikte inceleriz.</p></header>
-    <div class="b0001-iletisim-harita-yan-duzen"><div class="b0001-iletisim-harita-yan-harita"><iframe class="b0001-iletisim-harita-yan-iframe" src="https://maps.google.com/maps?q=37.0775,37.3574&amp;hl=tr&amp;z=16&amp;output=embed" title="Mücahitler, 52076. Sk. No:5F., 27090 Şehitkamil/Gaziantep" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="b0001-iletisim-harita-yan-kart"><ul class="b0001-iletisim-harita-yan-liste" role="list"><li class="b0001-iletisim-harita-yan-kanal"><span class="b0001-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">location_on</span><span class="b0001-iletisim-harita-yan-kgovde"><span class="b0001-iletisim-harita-yan-ketiket">Adres</span><a class="b0001-iletisim-harita-yan-deger" href="https://maps.google.com/?q=37.0775,37.3574" target="_blank" rel="noopener noreferrer">Mücahitler, 52076. Sk. No:5F., 27090 Şehitkamil/Gaziantep</a></span></li><li class="b0001-iletisim-harita-yan-kanal"><span class="b0001-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">call</span><span class="b0001-iletisim-harita-yan-kgovde"><span class="b0001-iletisim-harita-yan-ketiket">Telefon</span><a class="b0001-iletisim-harita-yan-deger" href="tel:05316791014"><bdi dir="ltr">0531 679 10 14</bdi></a></span></li><li class="b0001-iletisim-harita-yan-kanal"><span class="b0001-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">chat</span><span class="b0001-iletisim-harita-yan-kgovde"><span class="b0001-iletisim-harita-yan-ketiket">WhatsApp</span><a class="b0001-iletisim-harita-yan-deger" href="https://wa.me/905316791014?text=Merhaba%2C%20Reklam%20At%C3%B6lyesi'nden%20teklif%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"><bdi dir="ltr">+905316791014</bdi></a></span></li><li class="b0001-iletisim-harita-yan-kanal"><span class="b0001-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">mail</span><span class="b0001-iletisim-harita-yan-kgovde"><span class="b0001-iletisim-harita-yan-ketiket">E-posta</span><a class="b0001-iletisim-harita-yan-deger" href="mailto:info@reklamatolyesi.org"><bdi dir="ltr">info@reklamatolyesi.org</bdi></a></span></li><li class="b0001-iletisim-harita-yan-kanal"><span class="b0001-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">schedule</span><span class="b0001-iletisim-harita-yan-kgovde"><span class="b0001-iletisim-harita-yan-ketiket">Çalışma Saatleri</span><span class="b0001-iletisim-harita-yan-deger">Pazartesi – Cumartesi: 09:00 – 19:00<br />Pazar: Kapalı</span></span></li><li class="b0001-iletisim-harita-yan-kanal"><span class="b0001-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">directions</span><span class="b0001-iletisim-harita-yan-kgovde"><span class="b0001-iletisim-harita-yan-ketiket">Yol tarifi</span><a class="b0001-iletisim-harita-yan-deger" href="https://maps.google.com/?q=37.0775,37.3574" target="_blank" rel="noopener noreferrer">Yol tarifi al — Google Haritalar</a></span></li></ul></div></div>
+  <div id="content"><h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">İletişim | Reklam Atölyesi Gaziantep</h1><section class="b0000-iletisim-harita-yan" aria-labelledby="b0000-iletisim-harita-yan-e2y8bl-b">
+  <div class="b0000-iletisim-harita-yan-ic">
+    <header class="b0000-iletisim-harita-yan-bas"><p class="b0000-iletisim-harita-yan-ust">Konum ve Ulaşım</p><h2 class="b0000-iletisim-harita-yan-baslik" id="b0000-iletisim-harita-yan-e2y8bl-b">Atölyemize Nasıl Gelinir?</h2><p class="b0000-iletisim-harita-yan-metin">Reklam Atölyesi, Gaziantep Şehitkamil ilçesinde Mücahitler Mahallesi 52076. Sokak No:5F adresinde hizmet veriyor. Yol tarifi için haritadaki konumu kullanabilir ya da «Yol tarifi al» bağlantısıyla Google Haritalar'da rotanızı oluşturabilirsiniz. Ziyaretinizden önce telefonla ya da WhatsApp'tan haber verirseniz sizi atölyede karşılar, tabela, kutu harf, baskı ve kaplama örneklerini birlikte inceleriz.</p></header>
+    <div class="b0000-iletisim-harita-yan-duzen"><div class="b0000-iletisim-harita-yan-harita"><iframe class="b0000-iletisim-harita-yan-iframe" src="https://maps.google.com/maps?q=37.0775,37.3574&amp;hl=tr&amp;z=16&amp;output=embed" title="Mücahitler, 52076. Sk. No:5F., 27090 Şehitkamil/Gaziantep" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="b0000-iletisim-harita-yan-kart"><ul class="b0000-iletisim-harita-yan-liste" role="list"><li class="b0000-iletisim-harita-yan-kanal"><span class="b0000-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">location_on</span><span class="b0000-iletisim-harita-yan-kgovde"><span class="b0000-iletisim-harita-yan-ketiket">Adres</span><a class="b0000-iletisim-harita-yan-deger" href="https://maps.google.com/?q=37.0775,37.3574" target="_blank" rel="noopener noreferrer">Mücahitler, 52076. Sk. No:5F., 27090 Şehitkamil/Gaziantep</a></span></li><li class="b0000-iletisim-harita-yan-kanal"><span class="b0000-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">call</span><span class="b0000-iletisim-harita-yan-kgovde"><span class="b0000-iletisim-harita-yan-ketiket">Telefon</span><a class="b0000-iletisim-harita-yan-deger" href="tel:05316791014"><bdi dir="ltr">0531 679 10 14</bdi></a></span></li><li class="b0000-iletisim-harita-yan-kanal"><span class="b0000-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">chat</span><span class="b0000-iletisim-harita-yan-kgovde"><span class="b0000-iletisim-harita-yan-ketiket">WhatsApp</span><a class="b0000-iletisim-harita-yan-deger" href="https://wa.me/905316791014?text=Merhaba%2C%20Reklam%20At%C3%B6lyesi'nden%20teklif%20almak%20istiyorum." target="_blank" rel="noopener noreferrer"><bdi dir="ltr">+905316791014</bdi></a></span></li><li class="b0000-iletisim-harita-yan-kanal"><span class="b0000-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">mail</span><span class="b0000-iletisim-harita-yan-kgovde"><span class="b0000-iletisim-harita-yan-ketiket">E-posta</span><a class="b0000-iletisim-harita-yan-deger" href="mailto:info@reklamatolyesi.org"><bdi dir="ltr">info@reklamatolyesi.org</bdi></a></span></li><li class="b0000-iletisim-harita-yan-kanal"><span class="b0000-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">schedule</span><span class="b0000-iletisim-harita-yan-kgovde"><span class="b0000-iletisim-harita-yan-ketiket">Çalışma Saatleri</span><span class="b0000-iletisim-harita-yan-deger">Pazartesi – Cumartesi: 09:00 – 19:00<br />Pazar: Kapalı</span></span></li><li class="b0000-iletisim-harita-yan-kanal"><span class="b0000-iletisim-harita-yan-kikon material-symbols-outlined" aria-hidden="true">directions</span><span class="b0000-iletisim-harita-yan-kgovde"><span class="b0000-iletisim-harita-yan-ketiket">Yol tarifi</span><a class="b0000-iletisim-harita-yan-deger" href="https://maps.google.com/?q=37.0775,37.3574" target="_blank" rel="noopener noreferrer">Yol tarifi al — Google Haritalar</a></span></li></ul></div></div>
   </div>
 </section>
 
 
-<section class="b0002-sbl" aria-labelledby="sbl-6gv2tt-baslik">
-  <div class="b0002-sbl-ic">
-    <aside class="b0002-sbl-yan">
-      <p class="b0002-sbl-ust">SSS</p>
-      <h2 class="b0002-sbl-baslik" id="sbl-6gv2tt-baslik">Sıkça Sorulan Sorular</h2>
-      <p class="b0002-sbl-metin">Üretim süreci, teslim süresi, fiyatlama ve garanti hakkında en çok sorulan soruları yanıtladık. Aradığınız cevap burada yoksa bize WhatsApp'tan yazın.</p>
-      <a class="b0002-sbl-cta" href="https://wa.me/905316791014?text=Merhaba%2C%20Reklam%20At%C3%B6lyesi%27nden%20teklif%20almak%20istiyorum.">WhatsApp'tan sorun<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a>
+<section class="b0001-sbl" aria-labelledby="sbl-6gv2tt-baslik">
+  <div class="b0001-sbl-ic">
+    <aside class="b0001-sbl-yan">
+      <p class="b0001-sbl-ust">SSS</p>
+      <h2 class="b0001-sbl-baslik" id="sbl-6gv2tt-baslik">Sıkça Sorulan Sorular</h2>
+      <p class="b0001-sbl-metin">Üretim süreci, teslim süresi, fiyatlama ve garanti hakkında en çok sorulan soruları yanıtladık. Aradığınız cevap burada yoksa bize WhatsApp'tan yazın.</p>
+      <a class="b0001-sbl-cta" href="https://wa.me/905316791014?text=Merhaba%2C%20Reklam%20At%C3%B6lyesi%27nden%20teklif%20almak%20istiyorum.">WhatsApp'tan sorun<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a>
     </aside>
-    <div class="b0002-sbl-govde">
+    <div class="b0001-sbl-govde">
       
       
-      <div class="b0002-sbl-liste"><details class="b0002-sbl-oge" open><summary class="b0002-sbl-soru"><span class="b0002-sbl-no" aria-hidden="true">01</span><span class="b0002-sbl-soru-metin">Üretim süreci nasıl işliyor?</span><span class="b0002-sbl-arti" aria-hidden="true"></span></summary><div class="b0002-sbl-cevap"><p>Süreç dört adımda ilerler: önce ihtiyacınızı dinler, keşif ve ölçüm yaparız; ardından tasarımı hazırlayıp onayınıza sunarız; onaydan sonra üretimi kendi atölyemizde yaparız; son olarak montaj ekibimiz uygulamayı tamamlayıp işi teslim eder. Her adımda size bilgi veririz.</p></div></details><details class="b0002-sbl-oge"><summary class="b0002-sbl-soru"><span class="b0002-sbl-no" aria-hidden="true">02</span><span class="b0002-sbl-soru-metin">Teslim süresi ne kadar?</span><span class="b0002-sbl-arti" aria-hidden="true"></span></summary><div class="b0002-sbl-cevap"><p>Tasarım genellikle 1–3 iş günü içinde hazırlanır. Tasarım onayından sonra üretim çoğu işte 5–7 iş günü sürer; Gaziantep içinde kurulum süresi işin büyüklüğüne göre genellikle 3–7 iş günü arasında değişir. Kesin teslim tarihini teklifte yazılı olarak bildiririz.</p></div></details><details class="b0002-sbl-oge"><summary class="b0002-sbl-soru"><span class="b0002-sbl-no" aria-hidden="true">03</span><span class="b0002-sbl-soru-metin">Fiyatlar nasıl belirleniyor?</span><span class="b0002-sbl-arti" aria-hidden="true"></span></summary><div class="b0002-sbl-cevap"><p>Her iş ölçüye özel üretildiği için sabit bir fiyat listemiz yoktur. Fiyatı ölçü, malzeme, ışıklandırma, adet ve montaj koşulları belirler. Keşif ve ölçümden sonra kalem kalem yazılı teklif hazırlarız; teklifi onaylamadan üretime başlamayız.</p></div></details><details class="b0002-sbl-oge"><summary class="b0002-sbl-soru"><span class="b0002-sbl-no" aria-hidden="true">04</span><span class="b0002-sbl-soru-metin">Keşif ve ölçüm ücretli mi?</span><span class="b0002-sbl-arti" aria-hidden="true"></span></summary><div class="b0002-sbl-cevap"><p>Hayır. Keşif, ölçüm ve danışmanlık hizmetimiz ücretsizdir. Uygulama yerini birlikte inceler, en uygun malzeme ve ölçüyü belirleyip projenizi planlarız.</p></div></details><details class="b0002-sbl-oge"><summary class="b0002-sbl-soru"><span class="b0002-sbl-no" aria-hidden="true">05</span><span class="b0002-sbl-soru-metin">Ürünlerinizde garanti var mı?</span><span class="b0002-sbl-arti" aria-hidden="true"></span></summary><div class="b0002-sbl-cevap"><p>Evet. Kullandığımız malzemeler ve uygulama işçiliği garanti kapsamındadır. Garanti süresi ürün türüne (tabela, LED, araç kaplama, baskı) göre değişir ve teklifte yazılı olarak belirtilir. Montaj sonrasında da teknik destek sağlarız.</p></div></details><details class="b0002-sbl-oge"><summary class="b0002-sbl-soru"><span class="b0002-sbl-no" aria-hidden="true">06</span><span class="b0002-sbl-soru-metin">Teklif almak için ne göndermeliyim?</span><span class="b0002-sbl-arti" aria-hidden="true"></span></summary><div class="b0002-sbl-cevap"><p>Uygulama yerinin fotoğrafını, yaklaşık ölçüleri, varsa logonuzu ve istediğiniz ürünü WhatsApp'tan ya da e-postayla göndermeniz yeterlidir. Pazartesi–Cumartesi 09:00–19:00 saatleri arasında size dönüş yaparız.</p></div></details></div>
+      <div class="b0001-sbl-liste"><details class="b0001-sbl-oge" open><summary class="b0001-sbl-soru"><span class="b0001-sbl-no" aria-hidden="true">01</span><span class="b0001-sbl-soru-metin">Üretim süreci nasıl işliyor?</span><span class="b0001-sbl-arti" aria-hidden="true"></span></summary><div class="b0001-sbl-cevap"><p>Süreç dört adımda ilerler: önce ihtiyacınızı dinler, keşif ve ölçüm yaparız; ardından tasarımı hazırlayıp onayınıza sunarız; onaydan sonra üretimi kendi atölyemizde yaparız; son olarak montaj ekibimiz uygulamayı tamamlayıp işi teslim eder. Her adımda size bilgi veririz.</p></div></details><details class="b0001-sbl-oge"><summary class="b0001-sbl-soru"><span class="b0001-sbl-no" aria-hidden="true">02</span><span class="b0001-sbl-soru-metin">Teslim süresi ne kadar?</span><span class="b0001-sbl-arti" aria-hidden="true"></span></summary><div class="b0001-sbl-cevap"><p>Tasarım genellikle 1–3 iş günü içinde hazırlanır. Tasarım onayından sonra üretim çoğu işte 5–7 iş günü sürer; Gaziantep içinde kurulum süresi işin büyüklüğüne göre genellikle 3–7 iş günü arasında değişir. Kesin teslim tarihini teklifte yazılı olarak bildiririz.</p></div></details><details class="b0001-sbl-oge"><summary class="b0001-sbl-soru"><span class="b0001-sbl-no" aria-hidden="true">03</span><span class="b0001-sbl-soru-metin">Fiyatlar nasıl belirleniyor?</span><span class="b0001-sbl-arti" aria-hidden="true"></span></summary><div class="b0001-sbl-cevap"><p>Her iş ölçüye özel üretildiği için sabit bir fiyat listemiz yoktur. Fiyatı ölçü, malzeme, ışıklandırma, adet ve montaj koşulları belirler. Keşif ve ölçümden sonra kalem kalem yazılı teklif hazırlarız; teklifi onaylamadan üretime başlamayız.</p></div></details><details class="b0001-sbl-oge"><summary class="b0001-sbl-soru"><span class="b0001-sbl-no" aria-hidden="true">04</span><span class="b0001-sbl-soru-metin">Keşif ve ölçüm ücretli mi?</span><span class="b0001-sbl-arti" aria-hidden="true"></span></summary><div class="b0001-sbl-cevap"><p>Hayır. Keşif, ölçüm ve danışmanlık hizmetimiz ücretsizdir. Uygulama yerini birlikte inceler, en uygun malzeme ve ölçüyü belirleyip projenizi planlarız.</p></div></details><details class="b0001-sbl-oge"><summary class="b0001-sbl-soru"><span class="b0001-sbl-no" aria-hidden="true">05</span><span class="b0001-sbl-soru-metin">Ürünlerinizde garanti var mı?</span><span class="b0001-sbl-arti" aria-hidden="true"></span></summary><div class="b0001-sbl-cevap"><p>Evet. Kullandığımız malzemeler ve uygulama işçiliği garanti kapsamındadır. Garanti süresi ürün türüne (tabela, LED, araç kaplama, baskı) göre değişir ve teklifte yazılı olarak belirtilir. Montaj sonrasında da teknik destek sağlarız.</p></div></details><details class="b0001-sbl-oge"><summary class="b0001-sbl-soru"><span class="b0001-sbl-no" aria-hidden="true">06</span><span class="b0001-sbl-soru-metin">Teklif almak için ne göndermeliyim?</span><span class="b0001-sbl-arti" aria-hidden="true"></span></summary><div class="b0001-sbl-cevap"><p>Uygulama yerinin fotoğrafını, yaklaşık ölçüleri, varsa logonuzu ve istediğiniz ürünü WhatsApp'tan ya da e-postayla göndermeniz yeterlidir. Pazartesi–Cumartesi 09:00–19:00 saatleri arasında size dönüş yaparız.</p></div></details></div>
     </div>
   </div>
 </section>
@@ -633,13 +479,13 @@
 
 <script>
   (() => {
-    const kok = document.querySelector(".b0002-sbl");
+    const kok = document.querySelector(".b0001-sbl");
     if (!kok || kok.dataset.sblHazir) return;
     kok.dataset.sblHazir = "1";
-    const ogeler = [...kok.querySelectorAll(".b0002-sbl-oge")];
-    const girdi = kok.querySelector(".b0002-sbl-girdi");
-    const yok = kok.querySelector(".b0002-sbl-yok");
-    const cipler = [...kok.querySelectorAll(".b0002-sbl-cip")];
+    const ogeler = [...kok.querySelectorAll(".b0001-sbl-oge")];
+    const girdi = kok.querySelector(".b0001-sbl-girdi");
+    const yok = kok.querySelector(".b0001-sbl-yok");
+    const cipler = [...kok.querySelectorAll(".b0001-sbl-cip")];
     let kategori = "";
 
     
