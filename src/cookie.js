@@ -10,7 +10,7 @@ var MX_CEREZ_KATLAR = [
 
 var MX_COOKIE_I18N = {
   "cookingtext": {
-    "tr": "Size daha iyi hizmet sunabilmek için kvkk'na uygun ve sınırlı şekilde verilerinizi topluyoruz. Veri ve çerez politikamızı inceleyebilirsiniz.",
+    "tr": "Size daha iyi hizmet sunabilmek için verilerinizi KVKK'ya uygun ve sınırlı şekilde topluyoruz. Veri ve çerez politikamızı inceleyebilirsiniz.",
     "ar": "من أجل تقديم خدمة أفضل لك، نجمع بياناتك وفقًا لـ KVKK وبشكل محدود. يمكنك الاطلاع على سياسة البيانات وملفات تعريف الارتباط الخاصة بنا.",
     "de": "Um Ihnen einen besseren Service bieten zu können, erheben wir Ihre Daten gemäß KVKK und in begrenztem Umfang. Sie können unsere Daten- und Cookie-Richtlinie einsehen.",
     "en": "In order to provide you with a better service, we collect your data in accordance with KVKK and in a limited way. You can review our data and cookie policy.",
