@@ -314,6 +314,47 @@ html {
 }
 
 
+.mx-link {
+  display: inline;
+  padding: 0;
+  min-height: 0;
+  min-width: 0;
+  font-family: var(--mx-font-sans);
+  font-size: inherit;
+  font-weight: 500;
+  line-height: inherit;
+  color: var(--mx-color-primary) !important;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
+  cursor: pointer;
+  transition: color var(--mx-dur) var(--mx-ease), text-decoration-color var(--mx-dur) var(--mx-ease);
+}
+
+.mx-link:hover {
+  color: color-mix(in srgb, var(--mx-color-primary) 80%, #000) !important;
+  text-decoration-color: currentColor;
+}
+
+.mx-link:focus-visible {
+  outline: none;
+  box-shadow: var(--mx-focus-ring);
+  border-radius: var(--mx-radius-sm);
+  text-decoration-color: currentColor;
+}
+
+.mx-link:active { color: color-mix(in srgb, var(--mx-color-primary) 65%, #000) !important; }
+
+
+@media (hover: none) and (pointer: coarse) {
+  .mx-link { padding-block: var(--mx-space-2); }
+}
+
+
 
 .mx-field {
   display: flex;
